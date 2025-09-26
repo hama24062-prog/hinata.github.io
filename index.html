@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>浜田高校 オープンスクール2024</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 1rem;
+        }
+        .hero {
+            background: linear-gradient(135deg, #a7bfe8, #6190e8);
+            color: white;
+            padding: 4rem 1rem;
+            text-align: center;
+            border-radius: 1rem;
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 2rem;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: #6190e8;
+            border-radius: 9999px;
+        }
+        .card {
+            background-color: white;
+            border-radius: 1rem;
+            padding: 2rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <div class="container py-8">
+        <header class="hero mb-8">
+            <h1 class="text-4xl sm:text-5xl font-extrabold mb-4">
+                浜田高校 オープンスクール2024
+            </h1>
+            <p class="text-lg sm:text-xl font-medium mb-6">
+                一人じゃない。友達と一緒なら、もっと楽しい！
+            </p>
+            <a href="#register" class="bg-white text-[#6190e8] font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                今すぐ申し込む！
+            </a>
+        </header>
+
+        <main class="space-y-12">
+
+            <!-- 友だちと行きたい section -->
+            <section class="text-center">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-8 section-title">
+                    <span class="bg-white py-1 px-4 rounded-full shadow-md">
+                        友達と一緒に参加しよう！
+                    </span>
+                </h2>
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div class="card p-6">
+                        <p class="text-gray-700 text-lg mb-4">
+                            新しい高校生活、どんな感じかな？そんな不安も、大好きな友達と一緒ならワクワクに変わるはず。
+                            浜田高校のオープンスクールは、友達と一緒に参加できるから心強い！
+                            クラスの雰囲気や、先輩たちの様子を一緒に見に行こう。
+                        </p>
+                        <ul class="text-left list-disc list-inside text-gray-600 space-y-2">
+                            <li>友達と同じグループで行動できる</li>
+                            <li>みんなで学校の雰囲気を体験できる</li>
+                            <li>気になることは一緒に質問！</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <img src="https://placehold.co/400x300/a7bfe8/ffffff?text=+みんなで楽しく話す中学生+" alt="友達と話す中学生" class="rounded-lg shadow-lg w-full h-auto">
+                    </div>
+                </div>
+            </section>
+
+            <!-- 体験授業 section -->
+            <section class="text-center">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-8 section-title">
+                    <span class="bg-white py-1 px-4 rounded-full shadow-md">
+                        「やってみたい！」が見つかる体験授業
+                    </span>
+                </h2>
+                <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+                    <div class="card">
+                        <div class="bg-blue-100 text-blue-800 rounded-full inline-block px-3 py-1 text-sm font-semibold mb-2">
+                            理科
+                        </div>
+                        <h3 class="font-bold text-xl mb-2">
+                            科学マジックラボ
+                        </h3>
+                        <p class="text-gray-700">
+                            不思議な実験で科学の面白さを体験！火を使わない安全な実験で、理科の楽しさを再発見しよう。
+                        </p>
+                    </div>
+                    <div class="card">
+                        <div class="bg-green-100 text-green-800 rounded-full inline-block px-3 py-1 text-sm font-semibold mb-2">
+                            英語
+                        </div>
+                        <h3 class="font-bold text-xl mb-2">
+                            ゲームで英会話
+                        </h3>
+                        <p class="text-gray-700">
+                            英語は難しくない！ゲーム感覚で気軽に話せる英会話レッスン。恥ずかしがらずにLet's try!
+                        </p>
+                    </div>
+                    <div class="card">
+                        <div class="bg-purple-100 text-purple-800 rounded-full inline-block px-3 py-1 text-sm font-semibold mb-2">
+                            美術
+                        </div>
+                        <h3 class="font-bold text-xl mb-2">
+                            オリジナル作品を作ろう
+                        </h3>
+                        <p class="text-gray-700">
+                            絵が苦手でも大丈夫！デジタルツールを使って、自分だけのオリジナルキャラクターをデザインしよう。
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 部活動体験 section -->
+            <section class="text-center">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-8 section-title">
+                    <span class="bg-white py-1 px-4 rounded-full shadow-md">
+                        熱くなれる！部活動体験
+                    </span>
+                </h2>
+                <p class="text-gray-700 text-lg mb-6">
+                    運動が得意なキミも、何か新しいことに挑戦したいキミも。浜高には、夢中になれる部活動がたくさん！
+                    先輩たちと一緒に、部活動の雰囲気を肌で感じてみよう。
+                </p>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="card">
+                        <img src="https://placehold.co/200x150/6190e8/ffffff?text=+バスケ部+" alt="バスケットボール部の写真" class="rounded-lg mb-4 w-full h-auto">
+                        <h4 class="font-bold text-lg">バスケットボール部</h4>
+                    </div>
+                    <div class="card">
+                        <img src="https://placehold.co/200x150/6190e8/ffffff?text=サッカー部" alt="サッカー部の写真" class="rounded-lg mb-4 w-full h-auto">
+                        <h4 class="font-bold text-lg">サッカー部</h4>
+                    </div>
+                    <div class="card">
+                        <img src="https://placehold.co/200x150/6190e8/ffffff?text=吹奏楽部" alt="吹奏楽部の写真" class="rounded-lg mb-4 w-full h-auto">
+                        <h4 class="font-bold text-lg">吹奏楽部</h4>
+                    </div>
+                    <div class="card">
+                        <img src="https://placehold.co/200x150/6190e8/ffffff?text=eスポーツ部" alt="eスポーツ部の写真" class="rounded-lg mb-4 w-full h-auto">
+                        <h4 class="font-bold text-lg">eスポーツ部</h4>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 学校の雰囲気 section -->
+            <section class="text-center">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-8 section-title">
+                    <span class="bg-white py-1 px-4 rounded-full shadow-md">
+                        浜田高校の日常をのぞいてみよう
+                    </span>
+                </h2>
+                <p class="text-gray-700 text-lg mb-6">
+                    「どんな高校生活になるんだろう？」先輩たちが撮影した写真や動画で、浜高のリアルな雰囲気を知ることができます。
+                </p>
+                <div class="grid sm:grid-cols-2 gap-8">
+                    <div class="card">
+                        <img src="https://placehold.co/400x300/a7bfe8/ffffff?text=+校舎の写真+" alt="浜田高校の校舎" class="rounded-lg shadow-lg w-full h-auto mb-4">
+                        <p class="text-gray-700">
+                            広々とした校舎と開放的な教室。
+                        </p>
+                    </div>
+                    <div class="card">
+                        <img src="https://placehold.co/400x300/a7bfe8/ffffff?text=+昼休みの生徒たち+" alt="昼休みの生徒たち" class="rounded-lg shadow-lg w-full h-auto mb-4">
+                        <p class="text-gray-700">
+                            昼休みはみんなでおしゃべり！
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 登録フォーム section -->
+            <section id="register" class="text-center bg-white p-8 rounded-xl shadow-lg">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-8 section-title">
+                    <span class="bg-gray-100 py-1 px-4 rounded-full shadow-md">
+                        参加申し込みはこちら
+                    </span>
+                </h2>
+                <form class="space-y-4">
+                    <input type="text" placeholder="氏名" class="w-full p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <input type="email" placeholder="メールアドレス" class="w-full p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <select class="w-full p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <option value="">体験授業を選択</option>
+                        <option value="science">科学マジックラボ</option>
+                        <option value="english">ゲームで英会話</option>
+                        <option value="art">オリジナル作品を作ろう</option>
+                    </select>
+                    <select class="w-full p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <option value="">部活動体験を選択</option>
+                        <option value="basketball">バスケットボール部</option>
+                        <option value="soccer">サッカー部</option>
+                        <option value="band">吹奏楽部</option>
+                        <option value="esports">eスポーツ部</option>
+                    </select>
+                    <button type="submit" class="w-full bg-[#6190e8] text-white font-bold py-3 rounded-lg shadow-md transition duration-300 transform hover:scale-105">
+                        申し込む！
+                    </button>
+                </form>
+            </section>
+        </main>
+
+        <footer class="text-center text-gray-500 text-sm mt-8">
+            © 2024 浜田高校
+        </footer>
+    </div>
+</body>
+</html>
